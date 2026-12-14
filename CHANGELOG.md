@@ -1,5 +1,13 @@
 # Patch notes
 
+## 2.0 - December 2026
+
+- A new name, Purrsuit, and a new look in coffee colours, light and dark. Every job in the list is a latte cat.
+- A new logo and icon, a latte cat with its cup of coffee, and a brown window.
+- It installs beside the first app, "George is so smart", which stays as it is. You can use either one, or both at once.
+- Both show the same resume, jobs, applications and settings, so nothing has to be entered again and nothing goes out twice.
+- It does everything that 1.02 does, in the same places. Only the look is different.
+
 ## 1.02 - December 2026
 
 - The install file closes the app by itself if it is open, and opens it again when it is done.
