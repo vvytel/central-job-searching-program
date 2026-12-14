@@ -1,5 +1,17 @@
 # Patch notes
 
+## 1.01 - December 2026
+
+- One Submit button. The app works out whether an application goes by email or through the employer's website, and finishes it there by itself.
+- Employer websites stay inside the app. You only see one if it asks you to sign in or to prove you are not a robot.
+- Questions on application forms appear in the app. Your answers are remembered for the next employer, and Claude drafts the longer ones for you to check.
+- Pay, start date, work permit and similar answers can be filled in once, in Settings.
+- A Quick apply label shows the jobs that Submit should finish by itself.
+- For jobs on Indeed, LinkedIn and similar sites, Submit first looks for the same job on the employer's own website.
+- News from your email. Turn it on in Settings to see replies about the jobs you applied to with this app, such as interview invitations. Other email is ignored.
+- New versions install by themselves from now on.
+- Patch notes, here in Settings.
+
 ## 1.00 - December 2026
 
 - The first version. It finds contract Java jobs on several websites and keeps the ones that fit.
