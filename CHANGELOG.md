@@ -1,5 +1,11 @@
 # Patch notes
 
+## 1.02 - December 2026
+
+- The install file closes the app by itself if it is open, and opens it again when it is done.
+- Opening the install file twice shows the window that is already at work, instead of doing nothing.
+- Closing the app and opening it again right away now always works.
+
 ## 1.01 - December 2026
 
 - One Submit button. The app works out whether an application goes by email or through the employer's website, and finishes it there by itself.
