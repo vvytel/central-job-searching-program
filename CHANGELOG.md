@@ -1,5 +1,14 @@
 # Patch notes
 
+## 2.01 - December 2026
+
+- There is now a version for the Mac, with its own window and icon.
+- The cup shows how well you fit again: the fuller it is, the better the match.
+- Jobs you have prepared show their match at the top right, with a small cup beside it.
+- Calmer colours, light and dark. Fewer different tints, and the same brown for everything you can press.
+- Click the cat next to the name, and it purrs.
+- The app icon is drawn anew, flat and sharp at every size.
+
 ## 2.0 - December 2026
 
 - A new name, Purrsuit, and a new look in coffee colours, light and dark. Every job in the list is a latte cat.
@@ -7,6 +16,12 @@
 - It installs beside the first app, "George is so smart", which stays as it is. You can use either one, or both at once.
 - Both show the same resume, jobs, applications and settings, so nothing has to be entered again and nothing goes out twice.
 - It does everything that 1.02 does, in the same places. Only the look is different.
+
+## 1.03 - December 2026
+
+- The new look is here. It is called Purrsuit, and you can switch to it with one button, above your jobs or in Settings.
+- Your resume, details, jobs, applications and keys are all kept, because both apps use the same ones.
+- This app stays on your computer, so you can always go back to it.
 
 ## 1.02 - December 2026
 
