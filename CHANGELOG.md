@@ -1,5 +1,13 @@
 # Patch notes
 
+## 2.04 - December 2026
+
+- On Windows, job sites such as Dice now open in a panel on the right side of the Purrsuit window, not in a second window beside it. You stay signed in there, and Close puts the app back to full width. On the Mac they still open in a window of their own.
+- Jobs from more sites: Remote OK, Himalayas and Jobicy are now searched too, along with Dice.
+- Above the job list, a line shows which sites your jobs came from. If Indeed, LinkedIn, Glassdoor, ZipRecruiter or Jobs.ca are missing, it says why and takes you to the setting that brings them in (your email and their job alerts).
+- Dice jobs that can only be applied for on Dice ("Easy Apply") are marked "Apply on Dice" in the list.
+- Submit finds the employer's own application page more often: Refresh now reads the full Dice postings ahead of time, and the search covers more hiring services and staffing firms' names.
+
 ## 2.03 - December 2026
 
 - On the taskbar, Purrsuit now shows as Purrsuit with its own icon, not as Microsoft Edge, and its windows are kept apart from your web browsing. Pinning it to the taskbar pins Purrsuit itself.
