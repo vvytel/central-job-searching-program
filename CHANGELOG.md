@@ -1,5 +1,9 @@
 # Patch notes
 
+## 2.03 - December 2026
+
+- On the taskbar, Purrsuit now shows as Purrsuit with its own icon, not as Microsoft Edge, and its windows are kept apart from your web browsing. Pinning it to the taskbar pins Purrsuit itself.
+
 ## 2.02 - December 2026
 
 - You no longer need an AI key. Everything works without paying for anything.
