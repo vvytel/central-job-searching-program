@@ -1,5 +1,17 @@
 # Patch notes
 
+## 2.02 - December 2026
+
+- You no longer need an AI key. Everything works without paying for anything.
+- Every job in the list shows how well your resume matches it, before you prepare anything. Sort by best match to see those first.
+- Prepare application writes a letter from your details and the skills that match, without AI. You can change every word.
+- Use Claude for free: copy everything with one button, paste it into the free Claude chat, and paste the answer back. You get a better letter and suggested resume changes to accept or decline.
+- An AI key is now an extra for doing that with one press. Nothing reminds you of it anymore.
+- Choose contract work, permanent work or both in Settings. Permanent jobs are checked against a yearly salary that you set.
+- Submit no longer opens your web browser. Job sites such as Indeed open in a Purrsuit window of their own, beside the app, where you are already signed in, and the app can take the employer's page from there. Employer sites that need you for one step show inside the app, as before.
+- Opening the app no longer makes extra windows or leaves a window that does not work.
+- On the Mac, only Macs with an Apple chip (M1 or newer) get new versions. Macs with an Intel processor stay on 2.01.
+
 ## 2.01 - December 2026
 
 - There is now a version for the Mac, with its own window and icon.
